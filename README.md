@@ -6,4 +6,4 @@ The source is [eligrumman/sandra-books](https://github.com/eligrumman/sandra-boo
 
 Pages source: Settings → Pages → Source: GitHub Actions. No custom domain.
 
-Last refreshed 2026-11-22: yoga landing page taken off the preview at the Owner's request (needs more material from Sandra; branch feat/yoga-landing kept). Branch feat/immersive-artist-portfolio eb7756b.
+Last refreshed 2026-12-22: preview of neurographica workshop landing + 3 guides (Owner-approved); workflow now checks out branch preview/ng-workshop-guides (c6857ef, from feat/ng-workshop-guides c026b36). Production sandraleifer.com untouched.
