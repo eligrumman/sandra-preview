@@ -21,7 +21,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: eligrumman/sandra-books
-          ref: preview/ng-workshop-guides
+          ref: preview/quality-integration
           persist-credentials: false
       - uses: actions/setup-node@v4
         with:
